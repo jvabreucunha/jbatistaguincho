@@ -1,0 +1,22 @@
+# J.Batista Guincho 24 Horas
+
+> Empresa de guincho e reboque com caminhão plataforma (prancha), com base em Itapema, Santa Catarina, Brasil. Atendimento 24 horas, todos os dias, inclusive fins de semana e feriados. Telefone e WhatsApp: +55 47 99983-2710.
+
+- Área atendida: Itapema, Balneário Camboriú, Camboriú, Itajaí e Tijucas (SC), áreas urbanas e trechos da BR-101 entre Tijucas e Itajaí.
+- Veículos: carros de passeio, utilitários, caminhonetes, motos, veículos rebaixados ou sinistrados, máquinas e equipamentos.
+- Preço: informado por telefone ou WhatsApp antes de o guincho sair, conforme distância, tipo de veículo e horário.
+- Como chamar: ligar ou mandar mensagem no WhatsApp informando a localização (endereço, km da BR-101 ou ponto de referência), o veículo e o que aconteceu.
+
+## Páginas
+
+- [Início](https://jbatistaguincho.vercel.app/): visão geral, como chamar, serviços e perguntas frequentes
+- [Serviços](https://jbatistaguincho.vercel.app/servicos.html): carros, motos, máquinas e socorro 24 horas
+- [Guincho em Itapema](https://jbatistaguincho.vercel.app/cidades/itapema.html)
+- [Guincho em Balneário Camboriú](https://jbatistaguincho.vercel.app/cidades/balneario-camboriu.html)
+- [Guincho em Camboriú](https://jbatistaguincho.vercel.app/cidades/camboriu.html)
+- [Guincho em Itajaí](https://jbatistaguincho.vercel.app/cidades/itajai.html)
+- [Guincho em Tijucas](https://jbatistaguincho.vercel.app/cidades/tijucas.html)
+- [Contato](https://jbatistaguincho.vercel.app/contato.html)
+- [Dicas](https://jbatistaguincho.vercel.app/blog/)
+- [Quando chamar um guincho 24 horas: 7 sinais](https://jbatistaguincho.vercel.app/blog/quando-chamar-guincho-24-horas.html)
+- [O que fazer se o carro quebrar na BR-101](https://jbatistaguincho.vercel.app/blog/checklist-emergencia-veicular-br-101.html)
