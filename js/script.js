@@ -200,7 +200,7 @@
       e.preventDefault();
       var original = btn.innerHTML;
       var done = false;
-      var intro = "Olá! Preciso de um guincho.";
+      var intro = "Olá! Vim pelo " + (window.jbFromAd ? "anúncio" : "site") + " e preciso de um guincho.";
       var withoutLocation = intro + " Vou mandar minha localização aqui.";
 
       btn.setAttribute("aria-busy", "true");
