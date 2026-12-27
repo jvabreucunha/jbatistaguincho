@@ -242,4 +242,83 @@
       window.open(waLink(lines.join("\n")), "_blank");
     });
   }
+
+  // Chamado da página inicial: junta as respostas numa mensagem pronta.
+  // Nome e veículo ficam no localStorage do aparelho; a localização nunca é guardada.
+  var ticket = document.querySelector("#chamado");
+  if (ticket) {
+    var STORE = "jbChamado";
+    var SAVED = ["tipo", "modelo", "nome"];
+    var locBtn = ticket.querySelector(".ticket-loc");
+    var locLabel = locBtn.querySelector("span");
+    var status = ticket.querySelector(".ticket-status");
+    var mapLink = "";
+
+    var field = function (name) {
+      var el = ticket.elements[name];
+      return el ? String(el.value || "").trim() : "";
+    };
+
+    try {
+      var saved = JSON.parse(localStorage.getItem(STORE) || "{}");
+      SAVED.forEach(function (name) { if (saved[name]) ticket.elements[name].value = saved[name]; });
+    } catch (err) {}
+
+    var setStatus = function (text, isError) {
+      status.textContent = text;
+      status.classList.toggle("is-error", !!isError);
+    };
+
+    var locate = function () {
+      if (!("geolocation" in navigator)) {
+        setStatus("Este aparelho não informa a localização. Escreva um ponto de referência.", true);
+        return;
+      }
+      locBtn.disabled = true;
+      setStatus("");
+      locLabel.textContent = "Pegando sua localização…";
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        mapLink = "https://maps.google.com/?q=" + pos.coords.latitude.toFixed(6) + "," + pos.coords.longitude.toFixed(6);
+        locBtn.disabled = false;
+        locLabel.textContent = "Atualizar localização";
+        setStatus("Localização pronta. Ela vai junto na mensagem.");
+      }, function () {
+        locBtn.disabled = false;
+        locLabel.textContent = "Tentar de novo";
+        setStatus("Não deu para pegar a localização. Escreva a rua, o km ou um ponto de referência.", true);
+      }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+    };
+    locBtn.addEventListener("click", locate);
+
+    // Se a pessoa já liberou a localização antes, preenche no primeiro toque no formulário.
+    ticket.addEventListener("click", function (e) {
+      if (mapLink || locBtn.disabled || e.target.closest(".ticket-loc, [type=submit]")) return;
+      if (!navigator.permissions || !navigator.permissions.query) return;
+      navigator.permissions.query({ name: "geolocation" }).then(function (p) {
+        if (p.state === "granted" && !mapLink && !locBtn.disabled) locate();
+      }, function () {});
+    }, { once: true });
+
+    ticket.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var vehicle = [field("tipo"), field("modelo")].filter(Boolean).join(", ");
+      var lines = ["Olá! Vim pelo " + (window.jbFromAd ? "anúncio" : "site") + " e preciso de um guincho."];
+      [["O que aconteceu", field("problema")], ["Veículo", vehicle], ["Rodas giram", field("rodas")],
+        ["Localização", mapLink], [mapLink ? "Referência" : "Onde estou", field("local")],
+        ["Levar para", field("destino")], ["Nome", field("nome")]]
+        .forEach(function (item) { if (item[1]) lines.push(item[0] + ": " + item[1]); });
+      if (!mapLink && !field("local")) lines.push("Vou mandar minha localização aqui.");
+
+      try {
+        var keep = {};
+        SAVED.forEach(function (name) { keep[name] = field(name); });
+        localStorage.setItem(STORE, JSON.stringify(keep));
+      } catch (err) {}
+
+      gaEvent("generate_lead", { method: "whatsapp", contact_method: "whatsapp", cta_name: "chamado-form-submit" });
+      adsConversion("whatsapp");
+      var url = waLink(lines.join("\n"));
+      if (!window.open(url, "_blank")) window.location.href = url;
+    });
+  }
 })();
