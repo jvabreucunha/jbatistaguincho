@@ -51,17 +51,22 @@
         }
       ],
       "destination": "https://jbatistaguincho.com.br/$1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog",
       "destination": "/blog/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/index.html",
       "destination": "/blog/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
     }
   ]
 }

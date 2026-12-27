@@ -232,7 +232,7 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       function value(name) { return form[name] ? String(form[name].value).trim() : ""; }
-      var lines = [WA_DEFAULT_TEXT];
+      var lines = [window.jbFromAd ? WA_DEFAULT_TEXT.replace("site", "anúncio") : WA_DEFAULT_TEXT];
       [["nome", "Nome"], ["local", "Onde estou"], ["cidade", "Cidade"], ["veiculo", "Veículo"], ["mensagem", "O que aconteceu"]]
         .forEach(function (field) {
           if (value(field[0])) lines.push(field[1] + ": " + value(field[0]));
@@ -244,11 +244,11 @@
   }
 
   // Chamado da página inicial: junta as respostas numa mensagem pronta.
-  // Nome e veículo ficam no localStorage do aparelho; a localização nunca é guardada.
+  // O veículo fica no localStorage do aparelho; a localização nunca é guardada.
   var ticket = document.querySelector("#chamado");
   if (ticket) {
     var STORE = "jbChamado";
-    var SAVED = ["tipo", "modelo", "nome"];
+    var SAVED = ["tipo", "modelo"];
     var locBtn = ticket.querySelector(".ticket-loc");
     var locLabel = locBtn.querySelector("span");
     var status = ticket.querySelector(".ticket-status");
@@ -303,9 +303,9 @@
       e.preventDefault();
       var vehicle = [field("tipo"), field("modelo")].filter(Boolean).join(", ");
       var lines = ["Olá! Vim pelo " + (window.jbFromAd ? "anúncio" : "site") + " e preciso de um guincho."];
-      [["O que aconteceu", field("problema")], ["Veículo", vehicle], ["Rodas giram", field("rodas")],
+      [["Veículo", vehicle],
         ["Localização", mapLink], [mapLink ? "Referência" : "Onde estou", field("local")],
-        ["Levar para", field("destino")], ["Nome", field("nome")]]
+        ["Levar para", field("destino")]]
         .forEach(function (item) { if (item[1]) lines.push(item[0] + ": " + item[1]); });
       if (!mapLink && !field("local")) lines.push("Vou mandar minha localização aqui.");
 

@@ -12,7 +12,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="J.Batista Guincho 24 Horas">
+<meta property="og:site_name" content="J.Batista Guincho">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Retirada de Veículo do Pátio da PRF em Itapema | J.Batista">
 <meta property="og:description" content="Guincho para retirar carro ou moto do pátio da PRF em Itapema e região. Veja os documentos, o que pagar e como liberar. Ligue (47) 99983-2710.">
@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Inter18pt-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" fetchpriority="high" href="images/hero-guincho-suv-prata-600.webp" imagesrcset="images/hero-guincho-suv-prata-600.webp 600w, images/hero-guincho-suv-prata-750.webp 750w, images/hero-guincho-suv-prata.webp 900w" imagesizes="(max-width: 980px) 100vw, 560px">
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=4">
 
 <meta name="google-site-verification" content="XmPUxGmBCLtanrgr_U7ZO3r1abCZrq45vYKHdnxs1ok" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R05H2DJ7PQ"></script>
@@ -32,15 +32,16 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
+  "@id": "https://jbatistaguincho.com.br/retirada-veiculo-patio-prf.html#servico",
   "name": "Retirada de veículo do pátio da PRF",
   "serviceType": "Transporte por guincho de veículo liberado do pátio da PRF",
   "description": "Guincho para retirar carro ou moto do pátio da PRF em Itapema e região. Veja os documentos, o que pagar e como liberar. Ligue (47) 99983-2710.",
   "url": "https://jbatistaguincho.com.br/retirada-veiculo-patio-prf.html",
   "image": "https://jbatistaguincho.com.br/images/hero-guincho-suv-prata.webp",
   "provider": {
-    "@type": "AutoRepair",
+    "@type": "AutomotiveBusiness",
     "@id": "https://jbatistaguincho.com.br/#empresa",
-    "name": "J.Batista Guincho 24 Horas",
+    "name": "J.Batista Guincho",
     "telephone": "+5547999832710",
     "url": "https://jbatistaguincho.com.br/",
     "image": "https://jbatistaguincho.com.br/images/hero-guincho-ford-ka.webp",
@@ -80,6 +81,14 @@
     {
       "@type": "City",
       "name": "Tijucas"
+    },
+    {
+      "@type": "City",
+      "name": "Florianópolis"
+    },
+    {
+      "@type": "City",
+      "name": "Joinville"
     }
   ]
 }
@@ -168,7 +177,7 @@
       "name": "Vocês retiram moto apreendida também?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. A moto vai presa com cintas na prancha. Vale para carro, moto, utilitário e caminhonete."
+        "text": "Sim. A moto vai presa com cintas na prancha. Também buscamos carro, utilitário, caminhonete e outros veículos."
       }
     }
   ]
@@ -179,7 +188,7 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="brand">
+    <a href="/" class="brand">
       <img src="images/logo-jbatista-76.webp" alt="" class="brand-logo" width="38" height="44">
       <span class="brand-name">J.Batista Guincho<small>24 horas · Itapema e região</small></span>
     </a>
@@ -187,6 +196,8 @@
       <div class="has-sub">
         <a href="servicos.html">Serviços</a>
         <div class="sub-nav">
+          <a href="guincho-para-motos.html">Motos</a>
+          <a href="guincho-apos-acidente.html">Carro batido</a>
           <a href="transporte-off-road.html">Off-road 4x4</a>
           <a href="retirada-veiculo-patio-prf.html" aria-current="page">Pátio da PRF</a>
           <a href="guincho-carro-de-leilao.html">Carro de leilão</a>
@@ -194,7 +205,7 @@
         </div>
       </div>
       <div class="has-sub">
-        <a href="index.html#cidades">Cidades</a>
+        <a href="/#cidades">Cidades</a>
         <div class="sub-nav">
           <a href="cidades/itapema.html">Itapema</a>
           <a href="cidades/balneario-camboriu.html">Balneário Camboriú</a>
@@ -203,6 +214,8 @@
           <a href="cidades/tijucas.html">Tijucas</a>
           <a href="cidades/porto-belo.html">Porto Belo</a>
           <a href="cidades/bombinhas.html">Bombinhas</a>
+          <a href="cidades/florianopolis.html">Florianópolis</a>
+          <a href="cidades/joinville.html">Joinville</a>
         </div>
       </div>
       <a href="sobre.html">Sobre</a>
@@ -223,10 +236,9 @@
              sizes="(max-width: 980px) 100vw, 560px"
              width="900" height="675" fetchpriority="high"
              alt="SUV prata na prancha do guincho da J.Batista">
-        <figcaption>Nosso caminhão em atendimento.</figcaption>
       </figure>
       <div class="hero-content">
-        <p class="breadcrumbs"><a href="index.html">Início</a> / <a href="servicos.html">Serviços</a> / Pátio da PRF</p>
+        <p class="breadcrumbs"><a href="/">Início</a> / <a href="servicos.html">Serviços</a> / Pátio da PRF</p>
         <h1>Retirada de veículo do pátio da PRF em Itapema e região</h1>
         <p class="hero-lead">Carro ou moto apreendida na BR-101? Você faz a liberação, nós buscamos no pátio e levamos até o destino.</p>
         <div class="hero-ctas" data-hero-ctas>
@@ -234,11 +246,21 @@
           <a href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20retirar%20um%20ve%C3%ADculo%20do%20p%C3%A1tio%20da%20PRF." class="btn btn-wa btn-xl" data-cta="patio-hero-whatsapp" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg><span>Chamar no WhatsApp<small>Diga o pátio e o destino</small></span></a>
         </div>
         <ul class="hero-trust">
-          <li>Valor combinado antes de o guincho sair</li>
-          <li>Carro, moto, utilitário e caminhonete</li>
-          <li>Empresa particular de guincho, sem vínculo com a PRF</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-tag"></use></svg><span>Valor combinado antes de o guincho sair</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg><span>Carro, moto, caminhonete e outros</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg><span>Empresa particular de guincho, sem vínculo com a PRF</span></li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section class="facts-band" aria-label="Resumo do serviço">
+    <div class="container">
+      <dl class="facts">
+        <div><dt>O que fazemos</dt><dd>O transporte do veículo já liberado</dd></div>
+        <div><dt>O que é com você</dt><dd>Pagar os débitos e fazer a liberação</dd></div>
+        <div><dt>Mande junto</dt><dd>Pátio, modelo e destino</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -335,7 +357,7 @@
         </details>
         <details class="faq-item">
           <summary class="faq-q">Vocês retiram moto apreendida também?</summary>
-          <div class="faq-a"><p>Sim. A moto vai presa com cintas na prancha. Vale para carro, moto, utilitário e caminhonete.</p></div>
+          <div class="faq-a"><p>Sim. A moto vai presa com cintas na prancha. Também buscamos carro, utilitário, caminhonete e outros veículos.</p></div>
         </details>
       </div>
       <p class="muted mt-lg">Informações conferidas em dezembro de 2026 na <a href="https://www.gov.br/prf/pt-br/acesso-a-informacao/arquivos/carta-de-servicos-v1-1.pdf" target="_blank" rel="noopener">Carta de Serviços da PRF</a>, nos <a href="https://www.gov.br/prf/pt-br/assuntos/leiloes-prf/santa-catarina" target="_blank" rel="noopener">editais da PRF em Santa Catarina</a> e no <a href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm" target="_blank" rel="noopener">Código de Trânsito, artigos 271 e 328</a>. As regras podem mudar: vale o que estiver no seu DRV e a orientação da PRF.</p>
@@ -344,16 +366,12 @@
 
   <section class="section">
     <div class="container">
-      <div class="cta-band">
-        <div>
-          <h2>Veículo liberado? Nós buscamos.</h2>
-          <p>Diga em qual pátio está e para onde vai. O valor é combinado antes.</p>
-        </div>
-        <div class="cta-row">
-          <a href="tel:+5547999832710" class="btn btn-call btn-xl" data-cta="patio-cta-call"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span>Ligar agora<small>(47) 99983-2710</small></span></a>
-          <a href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20retirar%20um%20ve%C3%ADculo%20do%20p%C3%A1tio%20da%20PRF." class="btn btn-wa btn-xl" data-cta="patio-cta-whatsapp" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg><span>Chamar no WhatsApp<small>Diga o pátio e o destino</small></span></a>
-        </div>
-      </div>
+      <nav class="other-cities" aria-label="Serviços e dicas relacionados">
+        <span>Veja também:</span>
+        <a href="guincho-carro-de-leilao.html">Guincho para carro de leilão</a>
+        <a href="guincho-para-motos.html">Guincho para motos</a>
+        <a href="guincho-apos-acidente.html">Guincho para carro batido</a>
+      </nav>
       <nav class="other-cities" aria-label="Cidades atendidas">
         <span>Atendemos:</span>
         <a href="cidades/itapema.html">Itapema</a>
@@ -363,6 +381,8 @@
         <a href="cidades/camboriu.html">Camboriú</a>
         <a href="cidades/itajai.html">Itajaí</a>
         <a href="cidades/tijucas.html">Tijucas</a>
+        <a href="cidades/florianopolis.html">Florianópolis</a>
+        <a href="cidades/joinville.html">Joinville</a>
       </nav>
     </div>
   </section>
@@ -372,7 +392,7 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <strong>J.Batista Guincho 24 Horas</strong>
+        <strong>J.Batista Guincho</strong>
         <p>Guincho plataforma e auto socorro 24 horas, com base em Itapema/SC.</p>
         <a href="tel:+5547999832710" class="footer-phone" data-cta="footer-number">(47) 99983-2710</a>
       </div>
@@ -380,7 +400,8 @@
         <p class="footer-title">Serviços</p>
         <ul>
           <li><a href="servicos.html#leves">Guincho para carros</a></li>
-          <li><a href="servicos.html#motos">Guincho para motos</a></li>
+          <li><a href="guincho-para-motos.html">Guincho para motos</a></li>
+          <li><a href="guincho-apos-acidente.html">Guincho para carro batido</a></li>
           <li><a href="transporte-off-road.html">Transporte off-road 4x4</a></li>
           <li><a href="retirada-veiculo-patio-prf.html">Retirada do pátio da PRF</a></li>
           <li><a href="guincho-carro-de-leilao.html">Guincho para carro de leilão</a></li>
@@ -398,6 +419,8 @@
           <li><a href="cidades/tijucas.html">Guincho em Tijucas</a></li>
           <li><a href="cidades/porto-belo.html">Guincho em Porto Belo</a></li>
           <li><a href="cidades/bombinhas.html">Guincho em Bombinhas</a></li>
+          <li><a href="cidades/florianopolis.html">Guincho em Florianópolis</a></li>
+          <li><a href="cidades/joinville.html">Guincho em Joinville</a></li>
         </ul>
       </div>
       <div>
@@ -413,22 +436,27 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> J.Batista Guincho 24 Horas · Itapema/SC</span>
+      <span>© <span data-year>2026</span> J.Batista Guincho · <span class="nw">CNPJ 51.305.861/0001-19</span> · Itapema/SC</span>
       <a href="privacidade.html">Política de Privacidade</a>
     </div>
   </div>
 </footer>
 
-<a href="https://wa.me/5547999832710?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20um%20guincho." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp" data-cta="float-whatsapp">
+<a href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20retirar%20um%20ve%C3%ADculo%20do%20p%C3%A1tio%20da%20PRF." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp" data-cta="float-whatsapp">
   <svg aria-hidden="true" fill="#fff"><use href="#i-wa"></use></svg>
 </a>
 
 <div class="mobile-cta" role="region" aria-label="Contato rápido">
   <a href="tel:+5547999832710" class="mobile-cta-call" data-cta="sticky-call"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Ligar agora</a>
-  <a href="https://wa.me/5547999832710?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20um%20guincho." class="mobile-cta-wa" target="_blank" rel="noopener" data-cta="sticky-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>WhatsApp</a>
+  <a href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20retirar%20um%20ve%C3%ADculo%20do%20p%C3%A1tio%20da%20PRF." class="mobile-cta-wa" target="_blank" rel="noopener" data-cta="sticky-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>WhatsApp</a>
 </div>
 
 <svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-clock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3.5 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 2.8v5.4c0 4.6-3.1 8.2-7.5 9.8-4.4-1.6-7.5-5.2-7.5-9.8V5.8zM8.7 12l2.3 2.3 4.4-4.6"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3.5 11.6V4.5a1 1 0 0 1 1-1h7.1l8.4 8.4a1.5 1.5 0 0 1 0 2.1l-6 6a1.5 1.5 0 0 1-2.1 0zM8 8h.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.600 9.400l6.500-.9z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 16V7h12v9M14 10h4l4 3.500V16h-2M9.500 16h5M2 16h2.500M7 18.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5zM17.500 18.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
   <symbol id="i-wa" viewBox="0 0 32 32"><path d="M16 3C9.1 3 3.5 8.6 3.5 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.3c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.2 1.4 1.4-4.1-.2-.4a10.1 10.1 0 0 1-1.6-5.5C5.7 9.7 10.2 5.3 16 5.3S26.3 9.7 26.3 15.5 21.8 25.7 16 25.7z"/><path d="M21.6 18.1c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.2 3.4 5.4 4.7.8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
@@ -437,6 +465,6 @@
 
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
-<script defer src="js/script.js?v=3"></script>
+<script defer src="js/script.js?v=4"></script>
 </body>
 </html>

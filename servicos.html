@@ -12,17 +12,17 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="J.Batista Guincho 24 Horas">
+<meta property="og:site_name" content="J.Batista Guincho">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Serviços de Guincho, Reboque e Assistência 24h | J.Batista Guincho">
-<meta property="og:description" content="Guincho para carros e motos, reboque com plataforma, transporte de máquinas, socorro mecânico e resgate veicular.">
+<meta property="og:title" content="Serviços de Guincho, Reboque e Auto Socorro 24h | J.Batista">
+<meta property="og:description" content="Guincho para carros e motos, reboque com prancha, remoção após acidente, socorro 24h e transporte de máquinas em Itapema, BC, Itajaí e região.">
 <meta property="og:url" content="https://jbatistaguincho.com.br/servicos.html">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="images/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Inter18pt-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=4">
 
 <meta name="google-site-verification" content="XmPUxGmBCLtanrgr_U7ZO3r1abCZrq45vYKHdnxs1ok" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R05H2DJ7PQ"></script>
@@ -30,20 +30,187 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Guincho e reboque de veículos",
-  "provider": { "@type": "AutoRepair", "@id": "https://jbatistaguincho.com.br/#empresa", "name": "J.Batista Guincho 24 Horas", "telephone": "+5547999832710" },
-  "areaServed": ["Itapema", "Balneário Camboriú", "Camboriú", "Itajaí", "Tijucas", "Porto Belo", "Bombinhas"],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Serviços",
+  "@type": "CollectionPage",
+  "@id": "https://jbatistaguincho.com.br/servicos.html",
+  "url": "https://jbatistaguincho.com.br/servicos.html",
+  "name": "Serviços de guincho, reboque e auto socorro 24 horas",
+  "inLanguage": "pt-BR",
+  "about": {
+    "@id": "https://jbatistaguincho.com.br/#empresa"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Guincho para veículos leves" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Guincho para motos" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transporte de máquinas e equipamentos" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Assistência veicular e socorro mecânico 24 horas" } }
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/servicos.html#leves",
+          "name": "Guincho para carros e utilitários",
+          "url": "https://jbatistaguincho.com.br/servicos.html#leves",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/guincho-para-motos.html#servico",
+          "name": "Guincho para motos",
+          "url": "https://jbatistaguincho.com.br/guincho-para-motos.html",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/guincho-apos-acidente.html#servico",
+          "name": "Guincho para carro batido",
+          "url": "https://jbatistaguincho.com.br/guincho-apos-acidente.html",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/servicos.html#emergencia",
+          "name": "Auto socorro 24 horas",
+          "url": "https://jbatistaguincho.com.br/servicos.html#emergencia",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/transporte-off-road.html#servico",
+          "name": "Transporte off-road e guincho para 4x4",
+          "url": "https://jbatistaguincho.com.br/transporte-off-road.html",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/transporte-de-maquinas.html#servico",
+          "name": "Transporte de máquinas e equipamentos",
+          "url": "https://jbatistaguincho.com.br/transporte-de-maquinas.html",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/retirada-veiculo-patio-prf.html#servico",
+          "name": "Retirada de veículo do pátio da PRF",
+          "url": "https://jbatistaguincho.com.br/retirada-veiculo-patio-prf.html",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Service",
+          "@id": "https://jbatistaguincho.com.br/guincho-carro-de-leilao.html#servico",
+          "name": "Guincho para carro de leilão",
+          "url": "https://jbatistaguincho.com.br/guincho-carro-de-leilao.html",
+          "provider": {
+            "@id": "https://jbatistaguincho.com.br/#empresa"
+          }
+        }
+      }
     ]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Carro automático pode ser rebocado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pode, e o ideal é em cima da prancha, com as quatro rodas fora do chão. Puxar com as rodas de tração girando pode estragar o câmbio. Entenda o motivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E carro elétrico ou híbrido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Também vai na prancha. Avise o modelo ao chamar, porque alguns têm um modo próprio para transporte, explicado no manual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Carro rebaixado sobe na prancha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avise a altura ou mande uma foto de lado. Assim o guincheiro prepara a subida para não raspar o para-choque."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O carro está no subsolo ou em garagem baixa. Dá para tirar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mande a altura da entrada e uma foto da rampa. Se o caminhão não entrar, vemos como levar o carro até ele."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O carro está sem chave ou com o volante travado. E agora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avise na ligação. Dá para resolver em muitos casos, mas o guincheiro precisa chegar sabendo disso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que tirar do carro antes do guincho?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Documentos, dinheiro, eletrônicos e tudo que estiver solto. Deixe só a chave com o guincheiro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês levam para outra cidade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Diga a cidade e o endereço de destino para receber o valor do trajeto."
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -61,7 +228,7 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="brand">
+    <a href="/" class="brand">
       <img src="images/logo-jbatista-76.webp" alt="" class="brand-logo" width="38" height="44">
       <span class="brand-name">J.Batista Guincho<small>24 horas · Itapema e região</small></span>
     </a>
@@ -69,6 +236,8 @@
       <div class="has-sub">
         <a href="servicos.html" aria-current="page">Serviços</a>
         <div class="sub-nav">
+          <a href="guincho-para-motos.html">Motos</a>
+          <a href="guincho-apos-acidente.html">Carro batido</a>
           <a href="transporte-off-road.html">Off-road 4x4</a>
           <a href="retirada-veiculo-patio-prf.html">Pátio da PRF</a>
           <a href="guincho-carro-de-leilao.html">Carro de leilão</a>
@@ -76,7 +245,7 @@
         </div>
       </div>
       <div class="has-sub">
-        <a href="index.html#cidades">Cidades</a>
+        <a href="/#cidades">Cidades</a>
         <div class="sub-nav">
           <a href="cidades/itapema.html">Itapema</a>
           <a href="cidades/balneario-camboriu.html">Balneário Camboriú</a>
@@ -85,6 +254,8 @@
           <a href="cidades/tijucas.html">Tijucas</a>
           <a href="cidades/porto-belo.html">Porto Belo</a>
           <a href="cidades/bombinhas.html">Bombinhas</a>
+          <a href="cidades/florianopolis.html">Florianópolis</a>
+          <a href="cidades/joinville.html">Joinville</a>
         </div>
       </div>
       <a href="sobre.html">Sobre</a>
@@ -99,7 +270,7 @@
 <main>
   <section class="page-hero">
     <div class="container">
-      <p class="breadcrumbs"><a href="index.html">Início</a> / Serviços</p>
+      <p class="breadcrumbs"><a href="/">Início</a> / Serviços</p>
       <h1>Serviços de guincho, reboque e auto socorro 24 horas</h1>
       <p>Caminhão plataforma para carros, motos, caminhonetes e máquinas, com atendimento em Itapema e região. O valor é passado antes de o guincho sair.</p>
       <div class="cta-row">
@@ -111,7 +282,7 @@
 
   <nav class="service-index" aria-label="Serviços nesta página">
     <div class="container">
-      <a href="#leves">Carros</a><a href="#motos">Motos</a><a href="#acidentes">Acidentes</a><a href="#emergencia">Socorro 24h</a><a href="#pesados">Máquinas</a>
+      <a href="#leves">Carros</a><a href="#motos">Motos</a><a href="#acidentes">Acidentes</a><a href="#emergencia">Socorro 24h</a><a href="#off-road">4x4</a><a href="#pesados">Máquinas</a><a href="#patio-prf">Pátio da PRF</a><a href="#leilao">Leilão</a><a href="#duvidas">Dúvidas</a>
     </div>
   </nav>
 
@@ -126,10 +297,7 @@
             <li>Levamos até a oficina, sua casa, a concessionária ou o pátio</li>
             <li>Prancha para carros rebaixados, sinistrados ou de baixa altura</li>
             <li>Transporte entre as cidades da região</li>
-            <li>Busca de veículo liberado (veja a <a href="retirada-veiculo-patio-prf.html">retirada do pátio da PRF</a>)</li>
-            <li>Veículo arrematado (veja o <a href="guincho-carro-de-leilao.html">guincho para carro de leilão</a>)</li>
           </ul>
-          <a class="service-row-cta" href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20de%20guincho%20para%20um%20carro." target="_blank" rel="noopener" data-cta="servicos-leves-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>Pedir este serviço no WhatsApp</a>
         </div>
       </article>
 
@@ -143,7 +311,7 @@
             <li>Moto que não liga, com pneu furado ou após queda</li>
             <li>Entrega na oficina ou no endereço que você escolher</li>
           </ul>
-          <a class="service-row-cta" href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20de%20guincho%20para%20uma%20moto." target="_blank" rel="noopener" data-cta="servicos-motos-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>Pedir este serviço no WhatsApp</a>
+          <p><a href="guincho-para-motos.html">Ver a página de guincho para motos</a></p>
         </div>
       </article>
 
@@ -157,7 +325,7 @@
             <li>Remoção para oficina, pátio ou seguradora</li>
             <li>Atendimento em rua, rodovia e estrada de chão</li>
           </ul>
-          <a class="service-row-cta" href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site.%20Tive%20um%20acidente%20e%20preciso%20de%20guincho." target="_blank" rel="noopener" data-cta="servicos-acidentes-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>Pedir este serviço no WhatsApp</a>
+          <p><a href="guincho-apos-acidente.html">Ver o que fazer depois da batida</a></p>
         </div>
       </article>
 
@@ -171,47 +339,109 @@
             <li>Problema mecânico que impede o carro de seguir</li>
             <li>Carro parado em local perigoso ou mal iluminado</li>
           </ul>
-          <a class="service-row-cta" href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20de%20socorro%20agora." target="_blank" rel="noopener" data-cta="servicos-emergencia-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>Pedir este serviço no WhatsApp</a>
+        </div>
+      </article>
+
+      <article class="service-row" id="off-road">
+        <img src="images/guincho-caminhonete-hilux-card.webp" width="800" height="600" loading="lazy" decoding="async" alt="Caminhonete Hilux prata presa na prancha do guincho">
+        <div>
+          <h2>Caminhonetes e 4x4</h2>
+          <p>Transporte de caminhonete original ou preparada, jipe e carro de trilha.</p>
+          <ul class="check-list">
+            <li>Pane, quebra ou transporte agendado</li>
+            <li>Atendimento em estrada de chão, conforme o acesso</li>
+          </ul>
+          <p><a href="transporte-off-road.html">Ver a página de transporte off-road</a></p>
         </div>
       </article>
 
       <article class="service-row" id="pesados">
         <img src="images/guincho-mini-escavadeira-card.webp" width="800" height="600" loading="lazy" decoding="async" alt="Escavadeira pequena na prancha do guincho da J.Batista">
         <div>
-          <h2>Caminhonetes, máquinas e equipamentos</h2>
-          <p>Transporte de veículos maiores, máquinas e equipamentos, com rota planejada e plataforma compatível com o porte da carga.</p>
+          <h2>Transporte de máquinas</h2>
+          <p>Mini escavadeira, máquinas de obra, geradores e implementos que cabem na prancha.</p>
           <ul class="check-list">
-            <li>Caminhonetes e utilitários 4x4 (veja o <a href="transporte-off-road.html">transporte off-road</a>)</li>
-            <li>Máquinas de obra, geradores e implementos (veja o <a href="transporte-de-maquinas.html">transporte de máquinas</a>)</li>
-            <li>Movimentação programada entre pátios, oficinas e concessionárias</li>
+            <li>Entrega e retirada de máquina alugada</li>
+            <li>Mudança de uma obra para outra</li>
+            <li>Dia e horário combinados com a obra</li>
           </ul>
-          <a class="service-row-cta" href="https://wa.me/5547999832710?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20preciso%20transportar%20uma%20m%C3%A1quina%20ou%20equipamento." target="_blank" rel="noopener" data-cta="servicos-pesados-whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg>Pedir este serviço no WhatsApp</a>
+          <p><a href="transporte-de-maquinas.html">Ver a página de transporte de máquinas</a></p>
+        </div>
+      </article>
+
+      <article class="service-row" id="patio-prf">
+        <img src="images/hero-guincho-suv-prata-750.webp" width="800" height="600" loading="lazy" decoding="async" alt="SUV prata na prancha do guincho da J.Batista">
+        <div>
+          <h2>Retirada do pátio da PRF</h2>
+          <p>Você faz a liberação do veículo apreendido, nós buscamos no pátio e levamos até o destino.</p>
+          <ul class="check-list">
+            <li>Carro, moto, caminhonete e outros</li>
+            <li>Empresa particular, sem vínculo com a PRF</li>
+          </ul>
+          <p><a href="retirada-veiculo-patio-prf.html">Ver documentos e passo a passo</a></p>
+        </div>
+      </article>
+
+      <article class="service-row" id="leilao">
+        <img src="images/hero-guincho-carro-preto-dia-750.webp" width="800" height="600" loading="lazy" decoding="async" alt="Carro preto preso com cintas na prancha do guincho">
+        <div>
+          <h2>Carro de leilão</h2>
+          <p>Busca do veículo arrematado no pátio, com entrega na oficina, na vistoria ou na sua casa.</p>
+          <ul class="check-list">
+            <li>Retirada na data agendada com o pátio</li>
+            <li>Transporte em cima da prancha</li>
+          </ul>
+          <p><a href="guincho-carro-de-leilao.html">Ver prazo e documentos</a></p>
         </div>
       </article>
     </div>
   </section>
 
-  <section class="section section-light">
+  <section class="section section-light" id="duvidas">
     <div class="container">
-      <div class="cta-band">
-        <div>
-          <h2>Qual serviço você precisa agora?</h2>
-          <p>Fale com a gente por telefone ou WhatsApp e receba atendimento imediato.</p>
-        </div>
-        <div class="cta-row">
-          <a href="tel:+5547999832710" class="btn btn-call btn-xl" data-cta="servicos-cta"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span>Ligar agora<small>(47) 99983-2710</small></span></a>
-          <a href="https://wa.me/5547999832710?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20um%20guincho." class="btn btn-wa btn-xl" data-cta="servicos-cta-whatsapp" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"></use></svg><span>Chamar no WhatsApp<small>Mande foto e localização</small></span></a>
-        </div>
+      <div class="section-head">
+        <h2>Dúvidas antes de chamar o guincho</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-q">Carro automático pode ser rebocado?</summary>
+          <div class="faq-a"><p>Pode, e o ideal é em cima da prancha, com as quatro rodas fora do chão. Puxar com as rodas de tração girando pode estragar o câmbio. <a href="blog/carro-automatico-pode-ser-rebocado.html">Entenda o motivo</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">E carro elétrico ou híbrido?</summary>
+          <div class="faq-a"><p>Também vai na prancha. Avise o modelo ao chamar, porque alguns têm um modo próprio para transporte, explicado no manual.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Carro rebaixado sobe na prancha?</summary>
+          <div class="faq-a"><p>Avise a altura ou mande uma foto de lado. Assim o guincheiro prepara a subida para não raspar o para-choque.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">O carro está no subsolo ou em garagem baixa. Dá para tirar?</summary>
+          <div class="faq-a"><p>Mande a altura da entrada e uma foto da rampa. Se o caminhão não entrar, vemos como levar o carro até ele.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">O carro está sem chave ou com o volante travado. E agora?</summary>
+          <div class="faq-a"><p>Avise na ligação. Dá para resolver em muitos casos, mas o guincheiro precisa chegar sabendo disso.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">O que tirar do carro antes do guincho?</summary>
+          <div class="faq-a"><p>Documentos, dinheiro, eletrônicos e tudo que estiver solto. Deixe só a chave com o guincheiro.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Vocês levam para outra cidade?</summary>
+          <div class="faq-a"><p>Sim. Diga a cidade e o endereço de destino para receber o valor do trajeto.</p></div>
+        </details>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <strong>J.Batista Guincho 24 Horas</strong>
+        <strong>J.Batista Guincho</strong>
         <p>Guincho plataforma e auto socorro 24 horas, com base em Itapema/SC.</p>
         <a href="tel:+5547999832710" class="footer-phone" data-cta="footer-number">(47) 99983-2710</a>
       </div>
@@ -219,7 +449,8 @@
         <p class="footer-title">Serviços</p>
         <ul>
           <li><a href="servicos.html#leves">Guincho para carros</a></li>
-          <li><a href="servicos.html#motos">Guincho para motos</a></li>
+          <li><a href="guincho-para-motos.html">Guincho para motos</a></li>
+          <li><a href="guincho-apos-acidente.html">Guincho para carro batido</a></li>
           <li><a href="transporte-off-road.html">Transporte off-road 4x4</a></li>
           <li><a href="retirada-veiculo-patio-prf.html">Retirada do pátio da PRF</a></li>
           <li><a href="guincho-carro-de-leilao.html">Guincho para carro de leilão</a></li>
@@ -237,6 +468,8 @@
           <li><a href="cidades/tijucas.html">Guincho em Tijucas</a></li>
           <li><a href="cidades/porto-belo.html">Guincho em Porto Belo</a></li>
           <li><a href="cidades/bombinhas.html">Guincho em Bombinhas</a></li>
+          <li><a href="cidades/florianopolis.html">Guincho em Florianópolis</a></li>
+          <li><a href="cidades/joinville.html">Guincho em Joinville</a></li>
         </ul>
       </div>
       <div>
@@ -252,7 +485,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> J.Batista Guincho 24 Horas · Itapema/SC</span>
+      <span>© <span data-year>2026</span> J.Batista Guincho · <span class="nw">CNPJ 51.305.861/0001-19</span> · Itapema/SC</span>
       <a href="privacidade.html">Política de Privacidade</a>
     </div>
   </div>
@@ -276,6 +509,6 @@
 
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
-<script defer src="js/script.js?v=3"></script>
+<script defer src="js/script.js?v=4"></script>
 </body>
 </html>
