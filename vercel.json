@@ -43,6 +43,17 @@
   ],
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "jbatistaguincho.vercel.app"
+        }
+      ],
+      "destination": "https://jbatistaguincho.com.br/$1",
+      "permanent": true
+    },
+    {
       "source": "/blog",
       "destination": "/blog/",
       "permanent": true

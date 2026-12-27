@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jbatistaguincho.vercel.app/sitemap.xml
+Sitemap: https://jbatistaguincho.com.br/sitemap.xml
