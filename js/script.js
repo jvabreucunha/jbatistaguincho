@@ -60,6 +60,8 @@
     if (!link) return;
 
     var isTel = (link.getAttribute("href") || "").indexOf("tel:") === 0;
+    // Telefone de terceiros (ex.: concessionária da BR-101) não é contato da empresa.
+    if (isTel && link.getAttribute("href") !== "tel:" + PHONE_TEL) return;
     // No computador o tel: quase nunca completa a ligação: abre a janela com QR code
     // e não conta como lead (o lead conta no WhatsApp ou em "ligar pelo app" da janela).
     var desktopSheet = isTel && IS_DESKTOP && !link.hasAttribute("data-no-sheet");

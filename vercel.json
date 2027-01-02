@@ -43,6 +43,16 @@
   ],
   "redirects": [
     {
+      "source": "/(itapema|balneario-camboriu|camboriu|itajai|tijucas|porto-belo|bombinhas|florianopolis|joinville)",
+      "destination": "https://jbatistaguincho.com.br/cidades/$1.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/(itapema|balneario-camboriu|camboriu|itajai|tijucas|porto-belo|bombinhas|florianopolis|joinville)\\.html",
+      "destination": "https://jbatistaguincho.com.br/cidades/$1.html",
+      "statusCode": 301
+    },
+    {
       "source": "/((?!google39f479d77aa276db\\.html$).*)",
       "has": [
         {
